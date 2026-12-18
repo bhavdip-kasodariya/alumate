@@ -1,0 +1,1276 @@
+{
+ "blocks": [
+  {
+   "firstRow": 6,
+   "label": "2 TRACK",
+   "lastRow": 20,
+   "maxItems": 15
+  },
+  {
+   "firstRow": 26,
+   "label": "3 TRACK",
+   "lastRow": 36,
+   "maxItems": 11
+  }
+ ],
+ "columns": {
+  "E": "SQ.FT",
+  "F": "TOTAL TRACK",
+  "G": "SHUTTER / HANDLE / LENGTH",
+  "H": "HEIGHT",
+  "I": "MINI INTERLOCK",
+  "J": "RAIN FORCE INTERLOCK",
+  "K": "GLASS / LENGTH",
+  "L": "HEIGHT",
+  "M": "CUTTING MAP",
+  "N": "",
+  "O": "PCS",
+  "P": "SQ.FT",
+  "Q": "RUBBER",
+  "R": "WOOLPLY",
+  "S": "TRACK SQ.FT / LENGTH",
+  "T": "HEIGHT",
+  "U": "SS RAIL",
+  "V": "TRACK RUBBER"
+ },
+ "corrections": [
+  {
+   "cell": "E37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(E26:E35)",
+   "updated": "SUM(E26:E36)"
+  },
+  {
+   "cell": "F37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(F26:F35)",
+   "updated": "SUM(F26:F36)"
+  },
+  {
+   "cell": "G37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(G26:G35)",
+   "updated": "SUM(G26:G36)"
+  },
+  {
+   "cell": "H37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(H26:H35)",
+   "updated": "SUM(H26:H36)"
+  },
+  {
+   "cell": "I37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(I26:I35)",
+   "updated": "SUM(I26:I36)"
+  },
+  {
+   "cell": "J37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(J26:J35)",
+   "updated": "SUM(J26:J36)"
+  },
+  {
+   "cell": "O37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(O26:O35)",
+   "updated": "SUM(O26:O36)"
+  },
+  {
+   "cell": "P37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(P26:P35)",
+   "updated": "SUM(P26:P36)"
+  },
+  {
+   "cell": "Q37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(Q26:Q35)",
+   "updated": "SUM(Q26:Q36)"
+  },
+  {
+   "cell": "R37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(R26:R35)",
+   "updated": "SUM(R26:R36)"
+  },
+  {
+   "cell": "U37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(U26:U35)",
+   "updated": "SUM(U26:U36)"
+  },
+  {
+   "cell": "V37",
+   "description": "3 TRACK block has 11 rows (26-36) but the totals in row 37 summed rows 26-35, so an item in row 36 was not billed. Totals now include row 36. Approved by the product owner.",
+   "id": "I-21",
+   "original": "SUM(V26:V35)",
+   "updated": "SUM(V26:V36)"
+  }
+ ],
+ "formulas": {
+  "AE2": "(AD2*P47)",
+  "AE43": "(AD43*E38)",
+  "AE44": "(AD44*D47)",
+  "AE45": "(AD45*P38)",
+  "AE46": "(AD46*F38)",
+  "AE47": "F47",
+  "AE48": "J60",
+  "AE49": "SUM(AE43:AE48)+AE2",
+  "B41": "(G38+H38)",
+  "B42": "I38",
+  "B43": "J38",
+  "B44": "F21",
+  "B45": "F37",
+  "B46": "U38",
+  "C52": "P38",
+  "C53": "AD45",
+  "C54": "(C52*C53)",
+  "D21": "SUM(D6:D20)",
+  "D37": "SUM(D26:D36)",
+  "D38": "(D21+D37)",
+  "D41": "((B41/12)*C41)",
+  "D42": "((B42)/12)*C42",
+  "D43": "(B43/12)*C43",
+  "D44": "(B44/12)*C44",
+  "D45": "(B45/12)*C45",
+  "D47": "SUM(D41:D45)",
+  "D48": "AD44",
+  "D49": "(D47*D48)",
+  "E10": "IF((S10*T10)/144<10,10,(S10*T10)/144)*D10",
+  "E11": "IF((S11*T11)/144<10,10,(S11*T11)/144)*D11",
+  "E12": "IF((S12*T12)/144<10,10,(S12*T12)/144)*D12",
+  "E13": "IF((S13*T13)/144<10,10,(S13*T13)/144)*D13",
+  "E14": "IF((S14*T14)/144<10,10,(S14*T14)/144)*D14",
+  "E15": "IF((S15*T15)/144<10,10,(S15*T15)/144)*D15",
+  "E16": "IF((S16*T16)/144<10,10,(S16*T16)/144)*D16",
+  "E17": "IF((S17*T17)/144<10,10,(S17*T17)/144)*D17",
+  "E18": "IF((S18*T18)/144<10,10,(S18*T18)/144)*D18",
+  "E19": "IF((S19*T19)/144<10,10,(S19*T19)/144)*D19",
+  "E20": "IF((S20*T20)/144<10,10,(S20*T20)/144)*D20",
+  "E21": "SUM(E6:E20)",
+  "E26": "IF((S26*T26)/144<10,10,(S26*T26)/144)*D26",
+  "E27": "IF((S27*T27)/144<10,10,(S27*T27)/144)*D27",
+  "E28": "IF((S28*T28)/144<10,10,(S28*T28)/144)*D28",
+  "E29": "IF((S29*T29)/144<10,10,(S29*T29)/144)*D29",
+  "E30": "IF((S30*T30)/144<10,10,(S30*T30)/144)*D30",
+  "E31": "IF((S31*T31)/144<10,10,(S31*T31)/144)*D31",
+  "E32": "IF((S32*T32)/144<10,10,(S32*T32)/144)*D32",
+  "E33": "IF((S33*T33)/144<10,10,(S33*T33)/144)*D33",
+  "E34": "IF((S34*T34)/144<10,10,(S34*T34)/144)*D34",
+  "E35": "IF((S35*T35)/144<10,10,(S35*T35)/144)*D35",
+  "E36": "IF((S36*T36)/144<10,10,(S36*T36)/144)*D36",
+  "E37": "SUM(E26:E36)",
+  "E38": "(E21+E37)",
+  "E6": "IF((S6*T6)/144<10,10,(S6*T6)/144)*D6",
+  "E7": "IF((S7*T7)/144<10,10,(S7*T7)/144)*D7",
+  "E8": "IF((S8*T8)/144<10,10,(S8*T8)/144)*D8",
+  "E9": "IF((S9*T9)/144<10,10,(S9*T9)/144)*D9",
+  "F10": "(((S10*2)+(T10*2))/12)*D10",
+  "F11": "(((S11*2)+(T11*2))/12)*D11",
+  "F12": "(((S12*2)+(T12*2))/12)*D12",
+  "F13": "(((S13*2)+(T13*2))/12)*D13",
+  "F14": "(((S14*2)+(T14*2))/12)*D14",
+  "F15": "(((S15*2)+(T15*2))/12)*D15",
+  "F16": "(((S16*2)+(T16*2))/12)*D16",
+  "F17": "(((S17*2)+(T17*2))/12)*D17",
+  "F18": "(((S18*2)+(T18*2))/12)*D18",
+  "F19": "(((S19*2)+(T19*2))/12)*D19",
+  "F20": "(((S20*2)+(T20*2))/12)*D20",
+  "F21": "SUM(F6:F20)",
+  "F26": "(((B26*2)+(C26*2))*D26)/12",
+  "F27": "(((B27*2)+(C27*2))*D27)/12",
+  "F28": "(((B28*2)+(C28*2))*D28)/12",
+  "F29": "(((B29*2)+(C29*2))*D29)/12",
+  "F30": "(((B30*2)+(C30*2))*D30)/12",
+  "F31": "(((B31*2)+(C31*2))*D31)/12",
+  "F32": "(((B32*2)+(C32*2))*D32)/12",
+  "F33": "(((B33*2)+(C33*2))*D33)/12",
+  "F34": "(((B34*2)+(C34*2))*D34)/12",
+  "F35": "(((B35*2)+(C35*2))*D35)/12",
+  "F36": "(((B36*2)+(C36*2))*D36)/12",
+  "F37": "SUM(F26:F36)",
+  "F38": "(F21+F37)",
+  "F41": "(B41*E41)",
+  "F42": "(B42*E42)",
+  "F43": "(B43*E43)",
+  "F44": "(B44*E44)",
+  "F45": "(B45*E45)",
+  "F46": "(B46*E46)",
+  "F47": "SUM(F41:F45)",
+  "F6": "(((S6*2)+(T6*2))/12)*D6",
+  "F7": "(((S7*2)+(T7*2))/12)*D7",
+  "F8": "(((S8*2)+(T8*2))/12)*D8",
+  "F9": "(((S9*2)+(T9*2))/12)*D9",
+  "G10": "((((B10-3.75)/2)/12)*4)*D10",
+  "G11": "((((B11-3.75)/2)/12)*4)*D11",
+  "G12": "((((B12-3.75)/2)/12)*4)*D12",
+  "G13": "((((B13-3.75)/2)/12)*4)*D13",
+  "G14": "((((B14-3.75)/2)/12)*4)*D14",
+  "G15": "((((B15-3.75)/2)/12)*4)*D15",
+  "G16": "((((B16-3.75)/2)/12)*4)*D16",
+  "G17": "((((B17-3.75)/2)/12)*4)*D17",
+  "G18": "((((B18-3.75)/2)/12)*4)*D18",
+  "G19": "((((B19-3.75)/2)/12)*4)*D19",
+  "G20": "((((B20-3.75)/2)/12)*4)*D20",
+  "G21": "SUM(G6:G20)",
+  "G26": "((((B26-4.5)/3)*6)/12)*D26",
+  "G27": "((((B27-4.5)/3)*6)/12)*D27",
+  "G28": "((((B28-4.5)/3)*6)/12)*D28",
+  "G29": "((((B29-4.5)/3)*6)/12)*D29",
+  "G30": "((((B30-4.5)/3)*6)/12)*D30",
+  "G31": "((((B31-4.5)/3)*6)/12)*D31",
+  "G32": "((((B32-4.5)/3)*6)/12)*D32",
+  "G33": "((((B33-4.5)/3)*6)/12)*D33",
+  "G34": "((((B34-4.5)/3)*6)/12)*D34",
+  "G35": "((((B35-4.5)/3)*6)/12)*D35",
+  "G36": "((((B36-4.5)/3)*6)/12)*D36",
+  "G37": "SUM(G26:G36)",
+  "G38": "(G21+G37)",
+  "G6": "((((B6-3.75)/2)/12)*4)*D6",
+  "G7": "((((B7-3.75)/2)/12)*4)*D7",
+  "G8": "((((B8-3.75)/2)/12)*4)*D8",
+  "G9": "((((B9-3.75)/2)/12)*4)*D9",
+  "H10": "(((C10-3)/12)*2)*D10",
+  "H11": "(((C11-3)/12)*2)*D11",
+  "H12": "(((C12-3)/12)*2)*D12",
+  "H13": "(((C13-3)/12)*2)*D13",
+  "H14": "(((C14-3)/12)*2)*D14",
+  "H15": "(((C15-3)/12)*2)*D15",
+  "H16": "(((C16-3)/12)*2)*D16",
+  "H17": "(((C17-3)/12)*2)*D17",
+  "H18": "(((C18-3)/12)*2)*D18",
+  "H19": "(((C19-3)/12)*2)*D19",
+  "H20": "(((C20-3)/12)*2)*D20",
+  "H21": "SUM(H6:H20)",
+  "H26": "(((C26-3)*2)/12)*D26",
+  "H27": "(((C27-3)*2)/12)*D27",
+  "H28": "(((C28-3)*2)/12)*D28",
+  "H29": "(((C29-3)*2)/12)*D29",
+  "H30": "(((C30-3)*2)/12)*D30",
+  "H31": "(((C31-3)*2)/12)*D31",
+  "H32": "(((C32-3)*2)/12)*D32",
+  "H33": "(((C33-3)*2)/12)*D33",
+  "H34": "(((C34-3)*2)/12)*D34",
+  "H35": "(((C35-3)*2)/12)*D35",
+  "H36": "(((C36-3)*2)/12)*D36",
+  "H37": "SUM(H26:H36)",
+  "H38": "(H21+H37)",
+  "H6": "(((C6-3)/12)*2)*D6",
+  "H7": "(((C7-3)/12)*2)*D7",
+  "H8": "(((C8-3)/12)*2)*D8",
+  "H9": "(((C9-3)/12)*2)*D9",
+  "I10": "(H10*D10)/2",
+  "I11": "(H11*D11)/2",
+  "I12": "(H12*D12)/2",
+  "I13": "(H13*D13)/2",
+  "I14": "(H14*D14)/2",
+  "I15": "(H15*D15)/2",
+  "I16": "(H16*D16)/2",
+  "I17": "(H17*D17)/2",
+  "I18": "(H18*D18)/2",
+  "I19": "(H19*D19)/2",
+  "I20": "(H20*D20)/2",
+  "I21": "SUM(I6:I20)",
+  "I26": "(((C26-3)/12)*2)*D26",
+  "I27": "(((C27-3)/12)*2)*D27",
+  "I28": "(((C28-3)/12)*2)*D28",
+  "I29": "(((C29-3)/12)*2)*D29",
+  "I30": "(((C30-3)/12)*2)*D30",
+  "I31": "(((C31-3)/12)*2)*D31",
+  "I32": "(((C32-3)/12)*2)*D32",
+  "I33": "(((C33-3)/12)*2)*D33",
+  "I34": "(((C34-3)/12)*2)*D34",
+  "I35": "(((C35-3)/12)*2)*D35",
+  "I36": "(((C36-3)/12)*2)*D36",
+  "I37": "SUM(I26:I36)",
+  "I38": "(I21+I37)",
+  "I6": "(H6*D6)/2",
+  "I7": "(H7*D7)/2",
+  "I8": "(H8*D8)/2",
+  "I9": "(H9*D9)/2",
+  "J10": "(H10*D10)/2",
+  "J11": "(H11*D11)/2",
+  "J12": "(H12*D12)/2",
+  "J13": "(H13*D13)/2",
+  "J14": "(H14*D14)/2",
+  "J15": "(H15*D15)/2",
+  "J16": "(H16*D16)/2",
+  "J17": "(H17*D17)/2",
+  "J18": "(H18*D18)/2",
+  "J19": "(H19*D19)/2",
+  "J20": "(H20*D20)/2",
+  "J21": "SUM(J6:J20)",
+  "J26": "(((C26-3)/12)*2)*D26",
+  "J27": "(((C27-3)/12)*2)*D27",
+  "J28": "(((C28-3)/12)*2)*D28",
+  "J29": "(((C29-3)/12)*2)*D29",
+  "J30": "(((C30-3)/12)*2)*D30",
+  "J31": "(((C31-3)/12)*2)*D31",
+  "J32": "(((C32-3)/12)*2)*D32",
+  "J33": "(((C33-3)/12)*2)*D33",
+  "J34": "(((C34-3)/12)*2)*D34",
+  "J35": "(((C35-3)/12)*2)*D35",
+  "J36": "(((C36-3)/12)*2)*D36",
+  "J37": "SUM(J26:J36)",
+  "J38": "(J21+J37)",
+  "J42": "(D38*2)*I42",
+  "J43": "((D21*4)+(D37*6))*I43",
+  "J44": "(I44*D38*4)",
+  "J45": "((D21*4)+(D37*8))*I45",
+  "J46": "(R38*I46)",
+  "J47": "(Q38/25)*I47",
+  "J48": "((D21*1)+(D37*2))*I48",
+  "J49": "(D38*4*I49)",
+  "J50": "((D21*4)+(D37*8))*I50",
+  "J51": "((D21*2)+(D37*4))*I51",
+  "J52": "((D21*8)+(D37*8))*I52",
+  "J53": "(D38*4*I53)",
+  "J54": "D38*I54",
+  "J55": "D38*I55",
+  "J56": "I56*V38",
+  "J57": "((D21*2)+(D37*4))*I57",
+  "J58": "B46*I58",
+  "J59": "D38*I59",
+  "J6": "(H6*D6)/2",
+  "J60": "SUM(J42:J59)",
+  "J7": "(H7*D7)/2",
+  "J8": "(H8*D8)/2",
+  "J9": "(H9*D9)/2",
+  "K10": "(((B10-3.75)/2)+1.75)",
+  "K11": "(((B11-3.75)/2)+1.75)",
+  "K12": "(((B12-3.75)/2)+1.75)",
+  "K13": "(((B13-3.75)/2)+1.75)",
+  "K14": "(((B14-3.75)/2)+1.75)",
+  "K15": "(((B15-3.75)/2)+1.75)",
+  "K16": "(((B16-3.75)/2)+1.75)",
+  "K17": "(((B17-3.75)/2)+1.75)",
+  "K18": "(((B18-3.75)/2)+1.75)",
+  "K19": "(((B19-3.75)/2)+1.75)",
+  "K20": "(((B20-3.75)/2)+1.75)",
+  "K26": "((B26-4.5)/3)+1.75",
+  "K27": "((B27-4.5)/3)+1.75",
+  "K28": "((B28-4.5)/3)+1.75",
+  "K29": "((B29-4.5)/3)+1.75",
+  "K30": "((B30-4.5)/3)+1.75",
+  "K31": "((B31-4.5)/3)+1.75",
+  "K32": "((B32-4.5)/3)+1.75",
+  "K33": "((B33-4.5)/3)+1.75",
+  "K34": "((B34-4.5)/3)+1.75",
+  "K35": "((B35-4.5)/3)+1.75",
+  "K36": "((B36-4.5)/3)+1.75",
+  "K6": "(((B6-3.75)/2)+1.75)",
+  "K7": "(((B7-3.75)/2)+1.75)",
+  "K8": "(((B8-3.75)/2)+1.75)",
+  "K9": "(((B9-3.75)/2)+1.75)",
+  "L10": "(C10-3)-4.125",
+  "L11": "(C11-3)-4.125",
+  "L12": "(C12-3)-4.125",
+  "L13": "(C13-3)-4.125",
+  "L14": "(C14-3)-4.125",
+  "L15": "(C15-3)-4.125",
+  "L16": "(C16-3)-4.125",
+  "L17": "(C17-3)-4.125",
+  "L18": "(C18-3)-4.125",
+  "L19": "(C19-3)-4.125",
+  "L20": "(C20-3)-4.125",
+  "L26": "(C26-3)-4.125",
+  "L27": "(C27-3)-4.125",
+  "L28": "(C28-3)-4.125",
+  "L29": "(C29-3)-4.125",
+  "L30": "(C30-3)-4.125",
+  "L31": "(C31-3)-4.125",
+  "L32": "(C32-3)-4.125",
+  "L33": "(C33-3)-4.125",
+  "L34": "(C34-3)-4.125",
+  "L35": "(C35-3)-4.125",
+  "L36": "(C36-3)-4.125",
+  "L6": "(C6-3)-4.125",
+  "L7": "(C7-3)-4.125",
+  "L8": "(C8-3)-4.125",
+  "L9": "(C9-3)-4.125",
+  "M10": "IF(K10<=3, 3, IF(K10<=6, 6, IF(K10<=36, CEILING(K10, 3), CEILING(K10, 6))))",
+  "M11": "IF(K11<=3, 3, IF(K11<=6, 6, IF(K11<=36, CEILING(K11, 3), CEILING(K11, 6))))",
+  "M12": "IF(K12<=3, 3, IF(K12<=6, 6, IF(K12<=36, CEILING(K12, 3), CEILING(K12, 6))))",
+  "M13": "IF(K13<=3, 3, IF(K13<=6, 6, IF(K13<=36, CEILING(K13, 3), CEILING(K13, 6))))",
+  "M14": "IF(K14<=3, 3, IF(K14<=6, 6, IF(K14<=36, CEILING(K14, 3), CEILING(K14, 6))))",
+  "M15": "IF(K15<=3, 3, IF(K15<=6, 6, IF(K15<=36, CEILING(K15, 3), CEILING(K15, 6))))",
+  "M16": "IF(K16<=3, 3, IF(K16<=6, 6, IF(K16<=36, CEILING(K16, 3), CEILING(K16, 6))))",
+  "M17": "IF(K17<=3, 3, IF(K17<=6, 6, IF(K17<=36, CEILING(K17, 3), CEILING(K17, 6))))",
+  "M18": "IF(K18<=3, 3, IF(K18<=6, 6, IF(K18<=36, CEILING(K18, 3), CEILING(K18, 6))))",
+  "M19": "IF(K19<=3, 3, IF(K19<=6, 6, IF(K19<=36, CEILING(K19, 3), CEILING(K19, 6))))",
+  "M20": "IF(K20<=3, 3, IF(K20<=6, 6, IF(K20<=36, CEILING(K20, 3), CEILING(K20, 6))))",
+  "M26": "IF(K26<=3, 3, IF(K26<=6, 6, IF(K26<=36, CEILING(K26, 3), CEILING(K26, 6))))",
+  "M27": "IF(K27<=3, 3, IF(K27<=6, 6, IF(K27<=36, CEILING(K27, 3), CEILING(K27, 6))))",
+  "M28": "IF(K28<=3, 3, IF(K28<=6, 6, IF(K28<=36, CEILING(K28, 3), CEILING(K28, 6))))",
+  "M29": "IF(K29<=3, 3, IF(K29<=6, 6, IF(K29<=36, CEILING(K29, 3), CEILING(K29, 6))))",
+  "M30": "IF(K30<=3, 3, IF(K30<=6, 6, IF(K30<=36, CEILING(K30, 3), CEILING(K30, 6))))",
+  "M31": "IF(K31<=3, 3, IF(K31<=6, 6, IF(K31<=36, CEILING(K31, 3), CEILING(K31, 6))))",
+  "M32": "IF(K32<=3, 3, IF(K32<=6, 6, IF(K32<=36, CEILING(K32, 3), CEILING(K32, 6))))",
+  "M33": "IF(K33<=3, 3, IF(K33<=6, 6, IF(K33<=36, CEILING(K33, 3), CEILING(K33, 6))))",
+  "M34": "IF(K34<=3, 3, IF(K34<=6, 6, IF(K34<=36, CEILING(K34, 3), CEILING(K34, 6))))",
+  "M35": "IF(K35<=3, 3, IF(K35<=6, 6, IF(K35<=36, CEILING(K35, 3), CEILING(K35, 6))))",
+  "M36": "IF(K36<=3, 3, IF(K36<=6, 6, IF(K36<=36, CEILING(K36, 3), CEILING(K36, 6))))",
+  "M6": "IF(K6<=3, 3, IF(K6<=6, 6, IF(K6<=36, CEILING(K6, 3), CEILING(K6, 6))))",
+  "M7": "IF(K7<=3, 3, IF(K7<=6, 6, IF(K7<=36, CEILING(K7, 3), CEILING(K7, 6))))",
+  "M8": "IF(K8<=3, 3, IF(K8<=6, 6, IF(K8<=36, CEILING(K8, 3), CEILING(K8, 6))))",
+  "M9": "IF(K9<=3, 3, IF(K9<=6, 6, IF(K9<=36, CEILING(K9, 3), CEILING(K9, 6))))",
+  "N10": "IF(L10<=3, 3, IF(L10<=6, 6, IF(L10<=36, CEILING(L10, 3), CEILING(L10, 6))))",
+  "N11": "IF(L11<=3, 3, IF(L11<=6, 6, IF(L11<=36, CEILING(L11, 3), CEILING(L11, 6))))",
+  "N12": "IF(L12<=3, 3, IF(L12<=6, 6, IF(L12<=36, CEILING(L12, 3), CEILING(L12, 6))))",
+  "N13": "IF(L13<=3, 3, IF(L13<=6, 6, IF(L13<=36, CEILING(L13, 3), CEILING(L13, 6))))",
+  "N14": "IF(L14<=3, 3, IF(L14<=6, 6, IF(L14<=36, CEILING(L14, 3), CEILING(L14, 6))))",
+  "N15": "IF(L15<=3, 3, IF(L15<=6, 6, IF(L15<=36, CEILING(L15, 3), CEILING(L15, 6))))",
+  "N16": "IF(L16<=3, 3, IF(L16<=6, 6, IF(L16<=36, CEILING(L16, 3), CEILING(L16, 6))))",
+  "N17": "IF(L17<=3, 3, IF(L17<=6, 6, IF(L17<=36, CEILING(L17, 3), CEILING(L17, 6))))",
+  "N18": "IF(L18<=3, 3, IF(L18<=6, 6, IF(L18<=36, CEILING(L18, 3), CEILING(L18, 6))))",
+  "N19": "IF(L19<=3, 3, IF(L19<=6, 6, IF(L19<=36, CEILING(L19, 3), CEILING(L19, 6))))",
+  "N20": "IF(L20<=3, 3, IF(L20<=6, 6, IF(L20<=36, CEILING(L20, 3), CEILING(L20, 6))))",
+  "N26": "IF(L26<=3, 3, IF(L26<=6, 6, IF(L26<=36, CEILING(L26, 3), CEILING(L26, 6))))",
+  "N27": "IF(L27<=3, 3, IF(L27<=6, 6, IF(L27<=36, CEILING(L27, 3), CEILING(L27, 6))))",
+  "N28": "IF(L28<=3, 3, IF(L28<=6, 6, IF(L28<=36, CEILING(L28, 3), CEILING(L28, 6))))",
+  "N29": "IF(L29<=3, 3, IF(L29<=6, 6, IF(L29<=36, CEILING(L29, 3), CEILING(L29, 6))))",
+  "N30": "IF(L30<=3, 3, IF(L30<=6, 6, IF(L30<=36, CEILING(L30, 3), CEILING(L30, 6))))",
+  "N31": "IF(L31<=3, 3, IF(L31<=6, 6, IF(L31<=36, CEILING(L31, 3), CEILING(L31, 6))))",
+  "N32": "IF(L32<=3, 3, IF(L32<=6, 6, IF(L32<=36, CEILING(L32, 3), CEILING(L32, 6))))",
+  "N33": "IF(L33<=3, 3, IF(L33<=6, 6, IF(L33<=36, CEILING(L33, 3), CEILING(L33, 6))))",
+  "N34": "IF(L34<=3, 3, IF(L34<=6, 6, IF(L34<=36, CEILING(L34, 3), CEILING(L34, 6))))",
+  "N35": "IF(L35<=3, 3, IF(L35<=6, 6, IF(L35<=36, CEILING(L35, 3), CEILING(L35, 6))))",
+  "N36": "IF(L36<=3, 3, IF(L36<=6, 6, IF(L36<=36, CEILING(L36, 3), CEILING(L36, 6))))",
+  "N6": "IF(L6<=3, 3, IF(L6<=6, 6, IF(L6<=36, CEILING(L6, 3), CEILING(L6, 6))))",
+  "N7": "IF(L7<=3, 3, IF(L7<=6, 6, IF(L7<=36, CEILING(L7, 3), CEILING(L7, 6))))",
+  "N8": "IF(L8<=3, 3, IF(L8<=6, 6, IF(L8<=36, CEILING(L8, 3), CEILING(L8, 6))))",
+  "N9": "IF(L9<=3, 3, IF(L9<=6, 6, IF(L9<=36, CEILING(L9, 3), CEILING(L9, 6))))",
+  "O10": "2*D10",
+  "O11": "2*D11",
+  "O12": "2*D12",
+  "O13": "2*D13",
+  "O14": "2*D14",
+  "O15": "2*D15",
+  "O16": "2*D16",
+  "O17": "2*D17",
+  "O18": "2*D18",
+  "O19": "2*D19",
+  "O20": "2*D20",
+  "O21": "SUM(O6:O20)",
+  "O26": "(D26*3)",
+  "O27": "(D27*3)",
+  "O28": "(D28*3)",
+  "O29": "(D29*3)",
+  "O30": "(D30*3)",
+  "O31": "(D31*3)",
+  "O32": "(D32*3)",
+  "O33": "(D33*3)",
+  "O34": "(D34*3)",
+  "O35": "(D35*3)",
+  "O36": "(D36*3)",
+  "O37": "SUM(O26:O36)",
+  "O38": "(O21+O37)",
+  "O6": "2*D6",
+  "O7": "2*D7",
+  "O8": "2*D8",
+  "O9": "2*D9",
+  "P10": "(M10*N10*O10)/144",
+  "P11": "(M11*N11*O11)/144",
+  "P12": "(M12*N12*O12)/144",
+  "P13": "(M13*N13*O13)/144",
+  "P14": "(M14*N14*O14)/144",
+  "P15": "(M15*N15*O15)/144",
+  "P16": "(M16*N16*O16)/144",
+  "P17": "(M17*N17*O17)/144",
+  "P18": "(M18*N18*O18)/144",
+  "P19": "(M19*N19*O19)/144",
+  "P20": "(M20*N20*O20)/144",
+  "P21": "SUM(P6:P20)",
+  "P26": "((M26*N26*O26)/144)",
+  "P27": "((M27*N27*O27)/144)",
+  "P28": "((M28*N28*O28)/144)",
+  "P29": "((M29*N29*O29)/144)",
+  "P30": "((M30*N30*O30)/144)",
+  "P31": "((M31*N31*O31)/144)",
+  "P32": "((M32*N32*O32)/144)",
+  "P33": "((M33*N33*O33)/144)",
+  "P34": "((M34*N34*O34)/144)",
+  "P35": "((M35*N35*O35)/144)",
+  "P36": "((M36*N36*O36)/144)",
+  "P37": "SUM(P26:P36)",
+  "P38": "(P21+P37)",
+  "P47": "E38",
+  "P49": "(P51/P47)",
+  "P51": "AE49",
+  "P6": "(M6*N6*O6)/144",
+  "P7": "(M7*N7*O7)/144",
+  "P8": "(M8*N8*O8)/144",
+  "P9": "(M9*N9*O9)/144",
+  "Q10": "(((K10*2)+(L10*2))*O10)/12",
+  "Q11": "(((K11*2)+(L11*2))*O11)/12",
+  "Q12": "(((K12*2)+(L12*2))*O12)/12",
+  "Q13": "(((K13*2)+(L13*2))*O13)/12",
+  "Q14": "(((K14*2)+(L14*2))*O14)/12",
+  "Q15": "(((K15*2)+(L15*2))*O15)/12",
+  "Q16": "(((K16*2)+(L16*2))*O16)/12",
+  "Q17": "(((K17*2)+(L17*2))*O17)/12",
+  "Q18": "(((K18*2)+(L18*2))*O18)/12",
+  "Q19": "(((K19*2)+(L19*2))*O19)/12",
+  "Q20": "(((K20*2)+(L20*2))*O20)/12",
+  "Q21": "SUM(Q6:Q20)",
+  "Q26": "(((K26*2)+(L26*2))*O26)/12",
+  "Q27": "(((K27*2)+(L27*2))*O27)/12",
+  "Q28": "(((K28*2)+(L28*2))*O28)/12",
+  "Q29": "(((K29*2)+(L29*2))*O29)/12",
+  "Q30": "(((K30*2)+(L30*2))*O30)/12",
+  "Q31": "(((K31*2)+(L31*2))*O31)/12",
+  "Q32": "(((K32*2)+(L32*2))*O32)/12",
+  "Q33": "(((K33*2)+(L33*2))*O33)/12",
+  "Q34": "(((K34*2)+(L34*2))*O34)/12",
+  "Q35": "(((K35*2)+(L35*2))*O35)/12",
+  "Q36": "(((K36*2)+(L36*2))*O36)/12",
+  "Q37": "SUM(Q26:Q36)",
+  "Q38": "(Q21+Q37)",
+  "Q6": "(((K6*2)+(L6*2))*O6)/12",
+  "Q7": "(((K7*2)+(L7*2))*O7)/12",
+  "Q8": "(((K8*2)+(L8*2))*O8)/12",
+  "Q9": "(((K9*2)+(L9*2))*O9)/12",
+  "R10": "(G10*2)+(H10*2)",
+  "R11": "(G11*2)+(H11*2)",
+  "R12": "(G12*2)+(H12*2)",
+  "R13": "(G13*2)+(H13*2)",
+  "R14": "(G14*2)+(H14*2)",
+  "R15": "(G15*2)+(H15*2)",
+  "R16": "(G16*2)+(H16*2)",
+  "R17": "(G17*2)+(H17*2)",
+  "R18": "(G18*2)+(H18*2)",
+  "R19": "(G19*2)+(H19*2)",
+  "R20": "(G20*2)+(H20*2)",
+  "R21": "SUM(R6:R20)",
+  "R26": "(G26*2)+(H26/6)*4",
+  "R27": "(G27*2)+(H27/6)*4",
+  "R28": "(G28*2)+(H28/6)*4",
+  "R29": "(G29*2)+(H29/6)*4",
+  "R30": "(G30*2)+(H30/6)*4",
+  "R31": "(G31*2)+(H31/6)*4",
+  "R32": "(G32*2)+(H32/6)*4",
+  "R33": "(G33*2)+(H33/6)*4",
+  "R34": "(G34*2)+(H34/6)*4",
+  "R35": "(G35*2)+(H35/6)*4",
+  "R36": "(G36*2)+(H36/6)*4",
+  "R37": "SUM(R26:R36)",
+  "R38": "(R21+R37)",
+  "R6": "(G6*2)+(H6*2)",
+  "R7": "(G7*2)+(H7*2)",
+  "R8": "(G8*2)+(H8*2)",
+  "R9": "(G9*2)+(H9*2)",
+  "S10": "IF(B10<=3, 0, IF(B10<=6, 3, IF(B10<=3, CEILING(B10, 3), CEILING(B10, 3))))",
+  "S11": "IF(B11<=3, 0, IF(B11<=6, 3, IF(B11<=3, CEILING(B11, 3), CEILING(B11, 3))))",
+  "S12": "IF(B12<=3, 0, IF(B12<=6, 3, IF(B12<=3, CEILING(B12, 3), CEILING(B12, 3))))",
+  "S13": "IF(B13<=3, 0, IF(B13<=6, 3, IF(B13<=3, CEILING(B13, 3), CEILING(B13, 3))))",
+  "S14": "IF(B14<=3, 0, IF(B14<=6, 3, IF(B14<=3, CEILING(B14, 3), CEILING(B14, 3))))",
+  "S15": "IF(B15<=3, 0, IF(B15<=6, 3, IF(B15<=3, CEILING(B15, 3), CEILING(B15, 3))))",
+  "S16": "IF(B16<=3, 0, IF(B16<=6, 3, IF(B16<=3, CEILING(B16, 3), CEILING(B16, 3))))",
+  "S17": "IF(B17<=3, 0, IF(B17<=6, 3, IF(B17<=3, CEILING(B17, 3), CEILING(B17, 3))))",
+  "S18": "IF(B18<=3, 0, IF(B18<=6, 3, IF(B18<=3, CEILING(B18, 3), CEILING(B18, 3))))",
+  "S19": "IF(B19<=3, 0, IF(B19<=6, 3, IF(B19<=3, CEILING(B19, 3), CEILING(B19, 3))))",
+  "S20": "IF(B20<=3, 0, IF(B20<=6, 3, IF(B20<=3, CEILING(B20, 3), CEILING(B20, 3))))",
+  "S26": "IF(B26<=3, 0, IF(B26<=6, 3, IF(B26<=3, CEILING(B26, 3), CEILING(B26, 3))))",
+  "S27": "IF(B27<=3, 0, IF(B27<=6, 3, IF(B27<=3, CEILING(B27, 3), CEILING(B27, 3))))",
+  "S28": "IF(B28<=3, 0, IF(B28<=6, 3, IF(B28<=3, CEILING(B28, 3), CEILING(B28, 3))))",
+  "S29": "IF(B29<=3, 0, IF(B29<=6, 3, IF(B29<=3, CEILING(B29, 3), CEILING(B29, 3))))",
+  "S30": "IF(B30<=3, 0, IF(B30<=6, 3, IF(B30<=3, CEILING(B30, 3), CEILING(B30, 3))))",
+  "S31": "IF(B31<=3, 0, IF(B31<=6, 3, IF(B31<=3, CEILING(B31, 3), CEILING(B31, 3))))",
+  "S32": "IF(B32<=3, 0, IF(B32<=6, 3, IF(B32<=3, CEILING(B32, 3), CEILING(B32, 3))))",
+  "S33": "IF(B33<=3, 0, IF(B33<=6, 3, IF(B33<=3, CEILING(B33, 3), CEILING(B33, 3))))",
+  "S34": "IF(B34<=3, 0, IF(B34<=6, 3, IF(B34<=3, CEILING(B34, 3), CEILING(B34, 3))))",
+  "S35": "IF(B35<=3, 0, IF(B35<=6, 3, IF(B35<=3, CEILING(B35, 3), CEILING(B35, 3))))",
+  "S36": "IF(B36<=3, 0, IF(B36<=6, 3, IF(B36<=3, CEILING(B36, 3), CEILING(B36, 3))))",
+  "S6": "IF(B6<=3, 0, IF(B6<=6, 3, IF(B6<=3, CEILING(B6, 3), CEILING(B6, 3))))",
+  "S7": "IF(B7<=3, 0, IF(B7<=6, 3, IF(B7<=3, CEILING(B7, 3), CEILING(B7, 3))))",
+  "S8": "IF(B8<=3, 0, IF(B8<=6, 3, IF(B8<=3, CEILING(B8, 3), CEILING(B8, 3))))",
+  "S9": "IF(B9<=3, 0, IF(B9<=6, 3, IF(B9<=3, CEILING(B9, 3), CEILING(B9, 3))))",
+  "T10": "IF(C10<=3, 0, IF(C10<=6, 3, IF(C10<=3, CEILING(C10, 3), CEILING(C10, 3))))",
+  "T11": "IF(C11<=3, 0, IF(C11<=6, 3, IF(C11<=3, CEILING(C11, 3), CEILING(C11, 3))))",
+  "T12": "IF(C12<=3, 0, IF(C12<=6, 3, IF(C12<=3, CEILING(C12, 3), CEILING(C12, 3))))",
+  "T13": "IF(C13<=3, 0, IF(C13<=6, 3, IF(C13<=3, CEILING(C13, 3), CEILING(C13, 3))))",
+  "T14": "IF(C14<=3, 0, IF(C14<=6, 3, IF(C14<=3, CEILING(C14, 3), CEILING(C14, 3))))",
+  "T15": "IF(C15<=3, 0, IF(C15<=6, 3, IF(C15<=3, CEILING(C15, 3), CEILING(C15, 3))))",
+  "T16": "IF(C16<=3, 0, IF(C16<=6, 3, IF(C16<=3, CEILING(C16, 3), CEILING(C16, 3))))",
+  "T17": "IF(C17<=3, 0, IF(C17<=6, 3, IF(C17<=3, CEILING(C17, 3), CEILING(C17, 3))))",
+  "T18": "IF(C18<=3, 0, IF(C18<=6, 3, IF(C18<=3, CEILING(C18, 3), CEILING(C18, 3))))",
+  "T19": "IF(C19<=3, 0, IF(C19<=6, 3, IF(C19<=3, CEILING(C19, 3), CEILING(C19, 3))))",
+  "T20": "IF(C20<=3, 0, IF(C20<=6, 3, IF(C20<=3, CEILING(C20, 3), CEILING(C20, 3))))",
+  "T26": "IF(C26<=3, 0, IF(C26<=6, 3, IF(C26<=3, CEILING(C26, 3), CEILING(C26, 3))))",
+  "T27": "IF(C27<=3, 0, IF(C27<=6, 3, IF(C27<=3, CEILING(C27, 3), CEILING(C27, 3))))",
+  "T28": "IF(C28<=3, 0, IF(C28<=6, 3, IF(C28<=3, CEILING(C28, 3), CEILING(C28, 3))))",
+  "T29": "IF(C29<=3, 0, IF(C29<=6, 3, IF(C29<=3, CEILING(C29, 3), CEILING(C29, 3))))",
+  "T30": "IF(C30<=3, 0, IF(C30<=6, 3, IF(C30<=3, CEILING(C30, 3), CEILING(C30, 3))))",
+  "T31": "IF(C31<=3, 0, IF(C31<=6, 3, IF(C31<=3, CEILING(C31, 3), CEILING(C31, 3))))",
+  "T32": "IF(C32<=3, 0, IF(C32<=6, 3, IF(C32<=3, CEILING(C32, 3), CEILING(C32, 3))))",
+  "T33": "IF(C33<=3, 0, IF(C33<=6, 3, IF(C33<=3, CEILING(C33, 3), CEILING(C33, 3))))",
+  "T34": "IF(C34<=3, 0, IF(C34<=6, 3, IF(C34<=3, CEILING(C34, 3), CEILING(C34, 3))))",
+  "T35": "IF(C35<=3, 0, IF(C35<=6, 3, IF(C35<=3, CEILING(C35, 3), CEILING(C35, 3))))",
+  "T36": "IF(C36<=3, 0, IF(C36<=6, 3, IF(C36<=3, CEILING(C36, 3), CEILING(C36, 3))))",
+  "T6": "IF(C6<=3, 0, IF(C6<=6, 3, IF(C6<=3, CEILING(C6, 3), CEILING(C6, 3))))",
+  "T7": "IF(C7<=3, 0, IF(C7<=6, 3, IF(C7<=3, CEILING(C7, 3), CEILING(C7, 3))))",
+  "T8": "IF(C8<=3, 0, IF(C8<=6, 3, IF(C8<=3, CEILING(C8, 3), CEILING(C8, 3))))",
+  "T9": "IF(C9<=3, 0, IF(C9<=6, 3, IF(C9<=3, CEILING(C9, 3), CEILING(C9, 3))))",
+  "U10": "((B10-2)*2*D10)/12",
+  "U11": "((B11-2)*2*D11)/12",
+  "U12": "((B12-2)*2*D12)/12",
+  "U13": "((B13-2)*2*D13)/12",
+  "U14": "((B14-2)*2*D14)/12",
+  "U15": "((B15-2)*2*D15)/12",
+  "U16": "((B16-2)*2*D16)/12",
+  "U17": "((B17-2)*2*D17)/12",
+  "U18": "((B18-2)*2*D18)/12",
+  "U19": "((B19-2)*2*D19)/12",
+  "U20": "((B20-2)*2*D20)/12",
+  "U21": "SUM(U6:U20)",
+  "U26": "(((B26-2)*3)/12)*D26",
+  "U27": "(((B27-2)*3)/12)*D27",
+  "U28": "(((B28-2)*3)/12)*D28",
+  "U29": "(((B29-2)*3)/12)*D29",
+  "U30": "(((B30-2)*3)/12)*D30",
+  "U31": "(((B31-2)*3)/12)*D31",
+  "U32": "(((B32-2)*3)/12)*D32",
+  "U33": "(((B33-2)*3)/12)*D33",
+  "U34": "(((B34-2)*3)/12)*D34",
+  "U35": "(((B35-2)*3)/12)*D35",
+  "U36": "(((B36-2)*3)/12)*D36",
+  "U37": "SUM(U26:U36)",
+  "U38": "(U21+U37)",
+  "U6": "((B6-2)*2*D6)/12",
+  "U7": "((B7-2)*2*D7)/12",
+  "U8": "((B8-2)*2*D8)/12",
+  "U9": "((B9-2)*2*D9)/12",
+  "V10": "(((B10*2)+(C10*4))/12)*D10",
+  "V11": "(((B11*2)+(C11*4))/12)*D11",
+  "V12": "(((B12*2)+(C12*4))/12)*D12",
+  "V13": "(((B13*2)+(C13*4))/12)*D13",
+  "V14": "(((B14*2)+(C14*4))/12)*D14",
+  "V15": "(((B15*2)+(C15*4))/12)*D15",
+  "V16": "(((B16*2)+(C16*4))/12)*D16",
+  "V17": "(((B17*2)+(C17*4))/12)*D17",
+  "V18": "(((B18*2)+(C18*4))/12)*D18",
+  "V19": "(((B19*2)+(C19*4))/12)*D19",
+  "V20": "(((B20*2)+(C20*4))/12)*D20",
+  "V21": "SUM(V6:V20)",
+  "V26": "(((B26*3)+(C26*4))/12)*D26",
+  "V27": "(((B27*3)+(C27*4))/12)*D27",
+  "V28": "(((B28*3)+(C28*4))/12)*D28",
+  "V29": "(((B29*3)+(C29*4))/12)*D29",
+  "V30": "(((B30*3)+(C30*4))/12)*D30",
+  "V31": "(((B31*3)+(C31*4))/12)*D31",
+  "V32": "(((B32*3)+(C32*4))/12)*D32",
+  "V33": "(((B33*3)+(C33*4))/12)*D33",
+  "V34": "(((B34*3)+(C34*4))/12)*D34",
+  "V35": "(((B35*3)+(C35*4))/12)*D35",
+  "V36": "(((B36*3)+(C36*4))/12)*D36",
+  "V37": "SUM(V26:V36)",
+  "V38": "(V21+V37)",
+  "V6": "(((B6*2)+(C6*4))/12)*D6",
+  "V7": "(((B7*2)+(C7*4))/12)*D7",
+  "V8": "(((B8*2)+(C8*4))/12)*D8",
+  "V9": "(((B9*2)+(C9*4))/12)*D9"
+ },
+ "inputColumns": {
+  "height": "C",
+  "length": "B",
+  "qty": "D"
+ },
+ "key": "42_mm_gulf_series",
+ "outputs": [
+  {
+   "cell": "AE2",
+   "label": "PROFIT"
+  },
+  {
+   "cell": "D21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "E21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "F21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "G21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "H21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "I21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "J21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "O21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "P21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "Q21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "R21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "U21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "V21",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "D37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "E37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "F37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "G37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "H37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "I37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "J37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "O37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "P37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "Q37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "R37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "U37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "V37",
+   "label": "TOTAL"
+  },
+  {
+   "cell": "D38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "E38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "F38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "G38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "H38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "I38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "J38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "O38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "P38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "Q38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "R38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "U38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "V38",
+   "label": "GRAND TOTAL"
+  },
+  {
+   "cell": "B41",
+   "label": "HANDLE"
+  },
+  {
+   "cell": "D41",
+   "label": "HANDLE"
+  },
+  {
+   "cell": "F41",
+   "label": "HANDLE"
+  },
+  {
+   "cell": "B42",
+   "label": "MINI"
+  },
+  {
+   "cell": "D42",
+   "label": "MINI"
+  },
+  {
+   "cell": "F42",
+   "label": "MINI"
+  },
+  {
+   "cell": "J42",
+   "label": "LOCK"
+  },
+  {
+   "cell": "B43",
+   "label": "RAIN"
+  },
+  {
+   "cell": "D43",
+   "label": "RAIN"
+  },
+  {
+   "cell": "F43",
+   "label": "RAIN"
+  },
+  {
+   "cell": "J43",
+   "label": "BEARING"
+  },
+  {
+   "cell": "AE43",
+   "label": "PROFIT"
+  },
+  {
+   "cell": "B44",
+   "label": "2 TRACK"
+  },
+  {
+   "cell": "D44",
+   "label": "2 TRACK"
+  },
+  {
+   "cell": "F44",
+   "label": "2 TRACK"
+  },
+  {
+   "cell": "J44",
+   "label": "CONNECTOR"
+  },
+  {
+   "cell": "AE44",
+   "label": "ALUMINIUM"
+  },
+  {
+   "cell": "B45",
+   "label": "3 TRACK"
+  },
+  {
+   "cell": "D45",
+   "label": "3 TRACK"
+  },
+  {
+   "cell": "F45",
+   "label": "3 TRACK"
+  },
+  {
+   "cell": "J45",
+   "label": "SLIM CONNECTOR"
+  },
+  {
+   "cell": "AE45",
+   "label": "GLASS"
+  },
+  {
+   "cell": "B46",
+   "label": "SS RAIL"
+  },
+  {
+   "cell": "F46",
+   "label": "SS RAIL"
+  },
+  {
+   "cell": "J46",
+   "label": "WOOL PLY"
+  },
+  {
+   "cell": "AE46",
+   "label": "LABOUR"
+  },
+  {
+   "cell": "D47",
+   "label": "TOTAL WEIGHT"
+  },
+  {
+   "cell": "F47",
+   "label": "COATING AMOUNT"
+  },
+  {
+   "cell": "J47",
+   "label": "RUBBER"
+  },
+  {
+   "cell": "P47",
+   "label": "TOTAL SQ.FT"
+  },
+  {
+   "cell": "AE47",
+   "label": "COATING"
+  },
+  {
+   "cell": "D48",
+   "label": "RATE"
+  },
+  {
+   "cell": "J48",
+   "label": "BUMP STOPPER"
+  },
+  {
+   "cell": "AE48",
+   "label": "ACCESSORIES"
+  },
+  {
+   "cell": "D49",
+   "label": "AMOUNT"
+  },
+  {
+   "cell": "J49",
+   "label": "DATTA"
+  },
+  {
+   "cell": "P49",
+   "label": "RATE"
+  },
+  {
+   "cell": "AE49",
+   "label": "TOTAL ="
+  },
+  {
+   "cell": "J50",
+   "label": "MALE FEMALE"
+  },
+  {
+   "cell": "J51",
+   "label": "CLIP CAP"
+  },
+  {
+   "cell": "P51",
+   "label": "TOTAL AMOUNT"
+  },
+  {
+   "cell": "C52",
+   "label": "TOTAL SQ.FT"
+  },
+  {
+   "cell": "J52",
+   "label": "CLIP"
+  },
+  {
+   "cell": "C53",
+   "label": "RATE"
+  },
+  {
+   "cell": "J53",
+   "label": "ANGLE"
+  },
+  {
+   "cell": "C54",
+   "label": "AMOUNT"
+  },
+  {
+   "cell": "J54",
+   "label": "SCREW"
+  },
+  {
+   "cell": "J55",
+   "label": "SILICON"
+  },
+  {
+   "cell": "J56",
+   "label": "TRACK RUBBER"
+  },
+  {
+   "cell": "J57",
+   "label": "DUST PAD"
+  },
+  {
+   "cell": "J58",
+   "label": "SS RAIL"
+  },
+  {
+   "cell": "J59",
+   "label": "TEMPA BHADU"
+  },
+  {
+   "cell": "J60",
+   "label": "AMOUNT"
+  }
+ ],
+ "parameters": [
+  {
+   "cell": "AD2",
+   "default": 115.0,
+   "label": "PROFIT"
+  },
+  {
+   "cell": "C41",
+   "default": 4.7,
+   "label": "HANDLE"
+  },
+  {
+   "cell": "E41",
+   "default": 26.5,
+   "label": "HANDLE"
+  },
+  {
+   "cell": "C42",
+   "default": 3.3,
+   "label": "MINI"
+  },
+  {
+   "cell": "E42",
+   "default": 15.0,
+   "label": "MINI"
+  },
+  {
+   "cell": "I42",
+   "default": 1000.0,
+   "label": "LOCK"
+  },
+  {
+   "cell": "AD43",
+   "default": 40.0,
+   "label": "PROFIT"
+  },
+  {
+   "cell": "C43",
+   "default": 5.5,
+   "label": "RAIN"
+  },
+  {
+   "cell": "E43",
+   "default": 26.5,
+   "label": "RAIN"
+  },
+  {
+   "cell": "I43",
+   "default": 95.0,
+   "label": "BEARING"
+  },
+  {
+   "cell": "AD44",
+   "default": 458.0,
+   "label": "ALUMINIUM"
+  },
+  {
+   "cell": "C44",
+   "default": 6.5,
+   "label": "2 TRACK"
+  },
+  {
+   "cell": "E44",
+   "default": 39.0,
+   "label": "2 TRACK"
+  },
+  {
+   "cell": "I44",
+   "default": 13.0,
+   "label": "CONNECTOR"
+  },
+  {
+   "cell": "AD45",
+   "default": 100.0,
+   "label": "GLASS"
+  },
+  {
+   "cell": "C45",
+   "default": 8.4,
+   "label": "3 TRACK"
+  },
+  {
+   "cell": "E45",
+   "default": 46.0,
+   "label": "3 TRACK"
+  },
+  {
+   "cell": "I45",
+   "default": 20.0,
+   "label": "SLIM CONNECTOR"
+  },
+  {
+   "cell": "AD46",
+   "default": 55.0,
+   "label": "LABOUR"
+  },
+  {
+   "cell": "I46",
+   "default": 2.0,
+   "label": "WOOL PLY"
+  },
+  {
+   "cell": "I47",
+   "default": 225.0,
+   "label": "RUBBER"
+  },
+  {
+   "cell": "I48",
+   "default": 75.0,
+   "label": "BUMP STOPPER"
+  },
+  {
+   "cell": "I49",
+   "default": 5.0,
+   "label": "DATTA"
+  },
+  {
+   "cell": "I50",
+   "default": 5.0,
+   "label": "MALE FEMALE"
+  },
+  {
+   "cell": "I51",
+   "default": 5.0,
+   "label": "CLIP CAP"
+  },
+  {
+   "cell": "I52",
+   "default": 1.0,
+   "label": "CLIP"
+  },
+  {
+   "cell": "I53",
+   "default": 7.0,
+   "label": "ANGLE"
+  },
+  {
+   "cell": "I54",
+   "default": 35.0,
+   "label": "SCREW"
+  },
+  {
+   "cell": "I55",
+   "default": 35.0,
+   "label": "SILICON"
+  },
+  {
+   "cell": "I56",
+   "default": 7.0,
+   "label": "TRACK RUBBER"
+  },
+  {
+   "cell": "I57",
+   "default": 10.0,
+   "label": "DUST PAD"
+  },
+  {
+   "cell": "I58",
+   "default": 45.0,
+   "label": "SS RAIL"
+  },
+  {
+   "cell": "I59",
+   "default": 0.0,
+   "label": "TEMPA BHADU"
+  }
+ ],
+ "quotation": {
+  "amount": "P51",
+  "rate": "P49",
+  "sqft": "P47"
+ },
+ "ruleVersion": 2,
+ "sheet": "42 MM GULF SERIES",
+ "sourceWorkbookSha256": "0854fc3ce60e3461ee28b4f7348fa9999f752d59e4a99805fa442673a3557898",
+ "summary": {
+  "costLines": [
+   {
+    "cell": "AE2",
+    "label": "PROFIT"
+   },
+   {
+    "cell": "AE43",
+    "label": "PROFIT"
+   },
+   {
+    "cell": "AE44",
+    "label": "ALUMINIUM"
+   },
+   {
+    "cell": "AE45",
+    "label": "GLASS"
+   },
+   {
+    "cell": "AE46",
+    "label": "LABOUR"
+   },
+   {
+    "cell": "AE47",
+    "label": "COATING"
+   },
+   {
+    "cell": "AE48",
+    "label": "ACCESSORIES"
+   }
+  ],
+  "weight": {
+   "cell": "D47",
+   "label": "TOTAL WEIGHT"
+  }
+ }
+}
